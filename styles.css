@@ -1,0 +1,18 @@
+/* Twin Cities Animal Rescue - mobile-first design */
+:root { --forest:#214D3C; --cream:#F8F5EC; --teal:#247F70; --ink:#202C28; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--cream); color:var(--ink); font-family:Arial,Helvetica,sans-serif; line-height:1.65; }
+a { color:var(--forest); } a:hover { color:var(--teal); } a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible { outline:3px solid var(--teal); outline-offset:3px; }
+header { background:var(--forest); color:var(--cream); padding:1rem; }
+header a { color:var(--cream); } header img { width:160px; height:auto; background:white; padding:.3rem; border-radius:.5rem; }
+nav { display:flex; flex-direction:column; gap:.5rem; margin-top:.75rem; }
+nav a { padding:.45rem .75rem; border:1px solid var(--cream); border-radius:.5rem; text-decoration:none; font-weight:bold; }
+main { width:min(100% - 2rem, 1040px); margin:1.5rem auto 3rem; }
+h1,h2,h3 { line-height:1.25; color:var(--forest); } h1 { font-size:clamp(1.8rem,5vw,2.7rem); } h2 { font-size:1.45rem; }
+section { background:white; border-left:5px solid var(--teal); border-radius:.65rem; padding:1.2rem; margin:1.2rem 0; }
+img,video { max-width:100%; height:auto; } figure { margin:1rem 0; } figcaption { font-size:.95rem; margin-top:.4rem; }
+fieldset { border:1px solid var(--teal); border-radius:.5rem; } legend { font-weight:bold; } label { font-weight:600; }
+input:not([type=radio]),select,textarea { display:block; width:100%; max-width:35rem; padding:.7rem; border:1px solid var(--forest); border-radius:.35rem; font:inherit; background:white; color:var(--ink); }
+fieldset label { display:block; padding:.35rem 0; } button { background:var(--forest); color:white; border:0; border-radius:.4rem; padding:.8rem 1.2rem; font:inherit; font-weight:bold; cursor:pointer; }
+footer { background:var(--forest); color:var(--cream); padding:1.2rem; text-align:center; }
+@media (min-width: 720px) { header { display:flex; align-items:center; justify-content:space-between; gap:2rem; padding:1rem 5%; } nav { flex-direction:row; flex-wrap:wrap; margin-top:0; } main { margin-top:2.5rem; } section { padding:1.7rem 2rem; } }

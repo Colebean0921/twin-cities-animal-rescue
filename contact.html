@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Twin Cities Animal Rescue</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <a href="index.html"><img src="rescue-logo.png" alt="Twin Cities Animal Rescue logo" width="190"></a>
+  <nav aria-label="Main navigation"><a href="index.html">Home</a> | <a href="services.html">Services</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a></nav>
+</header>
+<main>
+<h1>Get involved</h1>
+<p>Interested in volunteering, fostering, or adoption information? Tell us about yourself.</p>
+<section><h2>Interest form</h2>
+<form action="#" method="post">
+  <p><label for="name">Full name</label><br><input id="name" name="name" type="text" required></p>
+  <p><label for="email">Email</label><br><input id="email" name="email" type="email" required></p>
+  <fieldset><legend>Interest type</legend>
+    <label><input type="radio" name="interest" value="volunteer" required> Volunteer</label>
+    <label><input type="radio" name="interest" value="foster"> Foster</label>
+    <label><input type="radio" name="interest" value="adoption"> Adoption information</label>
+  </fieldset>
+  <p><label for="availability">Availability</label><br>
+  <select id="availability" name="availability" required>
+    <option value="">Choose one</option><option>Weekdays</option><option>Evenings</option>
+    <option>Weekends</option><option>Flexible</option>
+  </select></p>
+  <p><label for="experience">Experience with pets</label><br>
+  <textarea id="experience" name="experience" rows="3" cols="40"></textarea></p>
+  <p><label for="message">Short message</label><br>
+  <textarea id="message" name="message" rows="4" cols="40" required></textarea></p>
+  <button type="submit">Submit interest</button>
+</form><p>This HTML-only sample form does not send information until a processing service is connected.</p></section>
+<section><h2>Service area</h2><p>Twin Cities area. [Insert confirmed boundaries.]</p>
+<h2>Office hours</h2><p>[Insert confirmed office hours.]</p></section>
+</main>
+<footer><p>Twin Cities Animal Rescue | Serving the Twin Cities community</p></footer>
+</body>
+</html>
